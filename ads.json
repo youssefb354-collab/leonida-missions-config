@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "adsEnabled": false,
+  "adsEnabled": true,
   "minAppVersion": "1.0.0",
   "units": {
     "banner": "ca-app-pub-5151856074386100/6843567253",
